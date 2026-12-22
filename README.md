@@ -34,3 +34,9 @@ Use the separate code repository's `reproduce_figure3.py` to regenerate the figu
 ## Citation and licensing
 
 See CITATION.cff for provisional citation metadata. No DOI or license is asserted yet. Before public release, ensure the manuscript's description of the original positive-a selection is accurate and confirm the license with the authors.
+
+## Use of Generative AI
+
+Generative AI (ChatGPT, OpenAI) was used as an assistive tool for dataset organization, documentation, and reproducibility verification.
+
+The original numerical datasets were preserved without modification.
