@@ -1,0 +1,11 @@
+{
+  "source": "original_training_parameters",
+  "binning": "historical",
+  "a_center": 10,
+  "fold_negative_a": false,
+  "orders": [
+    0,
+    1
+  ],
+  "manuscript": "v5e"
+}

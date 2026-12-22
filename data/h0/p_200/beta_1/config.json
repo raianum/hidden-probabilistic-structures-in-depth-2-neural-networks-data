@@ -1,0 +1,18 @@
+{
+  "p": 200,
+  "beta": 1.0,
+  "n_runs": 10000,
+  "n_train": 1000,
+  "epochs": 1000,
+  "lr": 0.001,
+  "lambda_c": 0.01,
+  "batch_runs": 64,
+  "seed_ab": 0,
+  "seed_c": "run index",
+  "convergence_start": 200,
+  "convergence_window": 50,
+  "convergence_tol": 1e-06,
+  "device": "mps",
+  "regularization": "lambda_c * mean(c**2)",
+  "stopped_runs_frozen": true
+}
