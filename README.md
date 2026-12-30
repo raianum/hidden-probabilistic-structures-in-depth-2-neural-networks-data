@@ -28,6 +28,8 @@ Target: H_n(x) exp(-x^2) / sqrt(pi * 2^n * n!).
 
 [`reference/`](reference/) contains figure coordinates derived from the preprint-preparation PDF for verification only, never as fitting input. Their correspondence to the public preprint has been independently checked. See [PROVENANCE.md](reference/PROVENANCE.md).
 
+The existing CSV identifiers are retained for compatibility and exact reproduction: `metadata_format=legacy_h0` denotes the core h0 array/metadata format, and `published_xi`, `published_tau`, and `matches_published_rounding` refer to fit values reported in the associated preprint and their agreement at the stated rounding precision.
+
 File integrity can be checked using:
 
 ```bash
@@ -38,7 +40,7 @@ sha256sum -c SHA256SUMS      # Linux
 
 ## Citation and license
 
-Please cite the [associated preprint](https://arxiv.org/abs/2612.39320v1) when using these materials. See [CITATION.cff](CITATION.cff). The data and accompanying materials are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). The companion code is separately licensed under the MIT License.
+Please cite the [associated preprint](https://arxiv.org/abs/2612.39320v1) when using these materials. See [CITATION.cff](CITATION.cff). The authors' data, reproduced results, manuscript-derived reference coordinates, and accompanying documentation in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See the [full license text](LICENSE), the [official legal code](https://creativecommons.org/licenses/by/4.0/legalcode), and [LICENSING.md](LICENSING.md) for the scope and attribution details. The companion code is separately licensed under the MIT License.
 
 ## Use of generative AI
 
